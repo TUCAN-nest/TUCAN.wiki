@@ -12,5 +12,3 @@ The most recent versions seem to be these (location as of 12/01/2023):
 A very old paper on the v2000 molfile format is published here:
 
 * A. Dalby, J.G. Nourse, W.D. Hounshell, A.K. Gushurst, D.L. Grier, B.A. Leland _et al._, Description of several chemical structure file formats used by computer programs developed at Molecular Design Limited, _J. Chem. Inf. Comp. Sci._ **1992**, _32_, 244-255, [doi:10.1021/ci00007a012](https://dx.doi.org/10.1021/ci00007a012).
-
-DOI: 10.1021/ci00007a012
